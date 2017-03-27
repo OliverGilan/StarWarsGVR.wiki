@@ -12,8 +12,9 @@ This is a Unity game designed to be played with Google's Cardboard VR but will w
 
 # Things To Improve
 There are quite a few things that a more experienced Unity developer could improve to really make the game more immersive and enjoyable.
+
 ### Turret Windows
-The player is supposed to be in the turret of the Millenium Falcon but I could not find any 3D models with an interior cockpit for the turrets. Because of that I took a TIE fighter model and removed the wings to leave just the cockpit, then placed the camera inside that. Because the models are not meant to be viewed from the inside, the windows can look a bit strange. Nearly every friend that has played the game has thought there was a crack in the screen when they were really just looking at the cockpit. Adding some glass elements or a more detailed interior would really help with immersion.
+The player is supposed to be in the turret of the Millenium Falcon but I could not find any 3D models with an interior cockpit for the turrets. Because of that I took a TIE fighter model and removed the wings to leave just the cockpit, then placed the camera inside that. Because the models are not meant to be viewed from the inside, the windows can look a bit strange. Nearly every friend that has played the game has thought there was a crack in the screen when they were really just looking at the cockpit. Adding some glass elements or a more detailed interior would really help with immersion. Plus in the film there is a visible cannon that extrudes from the ship so adding that sort of model could be really cool.
 
 ### Cutscenes
 An opening cutscene or a failure-state cutscene could be really cool to see and I left a Millenium Falcon model in the project in the event that anyone would like to do that.
